@@ -779,7 +779,7 @@ Espero su contacto para coordinar una reunión. ¡Gracias!`
                 <span className="text-cielo-blue text-xl flex-shrink-0 mt-1">📞</span>
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Contacto directo</h3>
-                  <p className="text-gray-600">+54 11 4567-8900</p>
+                  <p className="text-gray-600">+54 9 11 6405-3284</p>
                   <p className="text-gray-600">info@cieloazul.com.ar</p>
                 </div>
               </div>
